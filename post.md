@@ -40,14 +40,14 @@ But why do I need that extra box on your cooperation, and a comparison for defec
 
 [I played all the matches using a decider for the logic of proof order](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search), or rather for $\mathrm{R}^-$, its version without reflection: what is true in the standard model, the logic $\mathrm{R}$, then follows by stripping the boxes off the conclusion.
 I'll show you the arguments that work in $\mathrm{R}^-$.
-By an "argument" I mean a theorem of $\mathrm{R}^-$ of the form $\boxdot P \rightarrow Q$, where $\boxdot P$ means $P \wedge \Box P$, which I'll show with the premises $P$ above a line and the conclusion $Q$ below it.
+By an "argument" I mean a material conditional which is a theorem of $\mathrm{R}$.
 So the premises are assumed to be true and provable, as the definitions of the bots are.
 
 To make the notation more concise, let $C\_1$ mean $X(Y)=C$, $D\_1$ mean $X(Y)=D$, $C\_2$ mean $Y(X)=C$, and $D\_2$ mean $Y(X)=D$.
+$\boxdot P$ means $P \land \Box P$.
 
 FairBot vs CooperateBot:
 
-<!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (C₂ ∧ ¬D₂)) → (□C₁) -->
 $$\frac{\begin{gathered}
 C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
 D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
@@ -82,5 +82,3 @@ C₂ \rightarrow \Box C₂
 \end{gathered}}{\Box C₁}$$
 
 That proves cooperation with itself.
-
-
