@@ -42,42 +42,42 @@ To play FairBot against each opponent, we will make arguments in the logic of pr
 By an "argument" I mean a material conditional which is a theorem of $\mathrm{R}$.
 [I proved these using a decision procedure for a weakened logic](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
-To make the notation more concise, let $C\_1$ mean $X(Y)=C$, $D\_1$ mean $X(Y)=D$, $C\_2$ mean $Y(X)=C$, and $D\_2$ mean $Y(X)=D$.
+To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
 $\boxdot P$ means $P \land \Box P$.
 
 FairBot vs CooperateBot:
 
 $$\frac{\begin{gathered}
-\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
-\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
-\boxdot(C₂ \wedge \neg D₂)
-\end{gathered}}{C₁}$$
+\boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
+\boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
+\boxdot(C_2 \wedge \neg D_2)
+\end{gathered}}{C_1}$$
 
 FairBot vs DefectBot:
 
 $$\frac{\begin{gathered}
-\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
-\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
-\boxdot(D₂ \wedge \neg C₂)
-\end{gathered}}{D₁}$$
+\boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
+\boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
+\boxdot(D_2 \wedge \neg C_2)
+\end{gathered}}{D_1}$$
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
 $$\frac{\begin{gathered}
-\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
-\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
-\boxdot(C₂ \leftrightarrow \Box\Box C₁ \preceq \Box(\Box D₁ \prec \Box D₂)) \\
-\boxdot(D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁)
-\end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂)}$$
+\boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
+\boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
+\boxdot(C_2 \leftrightarrow \Box\Box C_1 \preceq \Box(\Box D_1 \prec \Box D_2)) \\
+\boxdot(D_2 \leftrightarrow \Box(\Box D_1 \prec \Box D_2) \prec \Box\Box C_1)
+\end{gathered}}{(\Box\Box C_1 \wedge \Box\Box C_2 \wedge \neg\Box\bot) \rightarrow (C_1 \wedge C_2)}$$
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
 
 We also have trivial lemmas, from a rule of $\mathrm{R}$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
 $$\frac{\begin{gathered}
-\boxdot((\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂)) \\
-\boxdot(C₁ \rightarrow \Box C₁) \\
-\boxdot(C₂ \rightarrow \Box C₂)
-\end{gathered}}{C₁}$$
+\boxdot((\Box\Box C_1 \wedge \Box\Box C_2 \wedge \neg\Box\bot) \rightarrow (C_1 \wedge C_2)) \\
+\boxdot(C_1 \rightarrow \Box C_1) \\
+\boxdot(C_2 \rightarrow \Box C_2)
+\end{gathered}}{C_1}$$
 
 That proves cooperation with itself.
