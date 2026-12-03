@@ -70,7 +70,19 @@ C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
 D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
 C₂ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₁ \prec \Box D₂) \\
 D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁
-\end{gathered}}{\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot \rightarrow C₁ \wedge C₂}$$
+\end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂}$$
 
+This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
+
+We also have a trivial lemma from a rule of $\mathrm{R}$ that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
+
+<!-- ⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (□C₁) -->
+$$\frac{\begin{gathered}
+(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂) \\
+C₁ \rightarrow \Box C₁ \\
+C₂ \rightarrow \Box C₂
+\end{gathered}}{\Box C₁}$$
+
+That proves cooperation with itself.
 
 
