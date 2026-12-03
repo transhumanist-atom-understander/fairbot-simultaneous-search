@@ -39,11 +39,12 @@ My cooperation condition involves your cooperation, my defection condition invol
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
 To play FairBot against each opponent, we will make arguments in the logic of proof order, $\mathrm{R}$.
-By an "argument" I mean a material conditional which is a theorem of $\mathrm{R}$.
-[I proved these using a decision procedure for a weakened logic](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
+The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA} \vdash Q$, we will prove $\mathrm{R} \vdash \boxdot P \rightarrow Q$, where $\boxdot P$ means $P \land \Box P$.
+
+[I proved the required conditionals in $\mathrm{R}$ using a decision procedure for a weakened logic](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
 To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
-$\boxdot P$ means $P \land \Box P$.
+I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunctions of the premises as the antecedent and the conclusion as the consequent.
 
 FairBot vs CooperateBot:
 
