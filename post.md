@@ -75,7 +75,7 @@ This means that in Peano arithmetic plus consistency, double-boxed cooperation i
 We also have trivial lemmas, from a rule of $\mathrm{R}$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
 $$\frac{\begin{gathered}
-\boxdot((\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂) \\
+\boxdot((\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂)) \\
 \boxdot(C₁ \rightarrow \Box C₁) \\
 \boxdot(C₂ \rightarrow \Box C₂)
 \end{gathered}}{C₁}$$
