@@ -72,12 +72,10 @@ $$\frac{\begin{gathered}
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
 
-We also have trivial lemmas, from a rule of $\mathrm{R}$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
+Cooperation follows in ordinary provability logic from that lemma, plus the trivial lemmas that cooperation implies provable cooperation:
 
 $$\frac{\begin{gathered}
 \boxdot((\Box\Box C_1 \wedge \Box\Box C_2 \wedge \neg\Box\bot) \rightarrow (C_1 \wedge C_2)) \\
 \boxdot(C_1 \rightarrow \Box C_1) \\
 \boxdot(C_2 \rightarrow \Box C_2)
 \end{gathered}}{C_1}$$
-
-That proves cooperation with itself.
