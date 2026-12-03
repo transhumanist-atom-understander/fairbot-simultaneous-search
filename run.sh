@@ -1,2 +1,2 @@
-uv run statements.py > theorems.lean
+uv run statements.py > theorems.csv
 uv run check-examples.py

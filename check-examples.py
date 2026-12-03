@@ -4,7 +4,7 @@ from rtableau import Decider
 
 decider_path = os.environ['DECIDE_PROVABILITY']
 with Decider(decider_path, timeout=1) as d:
-    with open('theorems.lean') as f:
+    with open('theorems.csv') as f:
         reader = csv.reader(f)
         for row in reader:
             label = row[0]
