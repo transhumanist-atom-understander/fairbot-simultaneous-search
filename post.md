@@ -38,11 +38,9 @@ I guess they make sense.
 My cooperation condition involves your cooperation, my defection condition involves your defection.
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
-[I played all the matches using a decider for the logic of proof order](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
-
-I'll show you the arguments that work in $\mathrm{R}$.
+To play FairBot against each opponent, we will make arguments in the logic of proof order, $\mathrm{R}$.
 By an "argument" I mean a material conditional which is a theorem of $\mathrm{R}$.
-So the premises are assumed to be true and provable, as the definitions of the bots are.
+[I proved these using a decision procedure for a weakened logic](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
 To make the notation more concise, let $C\_1$ mean $X(Y)=C$, $D\_1$ mean $X(Y)=D$, $C\_2$ mean $Y(X)=C$, and $D\_2$ mean $Y(X)=D$.
 $\boxdot P$ means $P \land \Box P$.
