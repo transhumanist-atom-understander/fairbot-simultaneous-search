@@ -51,7 +51,7 @@ $$\frac{\begin{gathered}
 \boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
 \boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
 \boxdot(C₂ \wedge \neg D₂)
-\end{gathered}}{\Box C₁}$$
+\end{gathered}}{C₁}$$
 
 FairBot vs DefectBot:
 
@@ -59,7 +59,7 @@ $$\frac{\begin{gathered}
 \boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
 \boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
 \boxdot(D₂ \wedge \neg C₂)
-\end{gathered}}{\Box\Box D₁}$$
+\end{gathered}}{D₁}$$
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
@@ -78,6 +78,6 @@ $$\frac{\begin{gathered}
 \boxdot((\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂) \\
 \boxdot(C₁ \rightarrow \Box C₁) \\
 \boxdot(C₂ \rightarrow \Box C₂)
-\end{gathered}}{\Box C₁}$$
+\end{gathered}}{C₁}$$
 
 That proves cooperation with itself.
