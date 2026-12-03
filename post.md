@@ -75,7 +75,7 @@ D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
 
-We also have a trivial lemma from a rule of $\mathrm{R}$ that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
+We also have trivial lemmas, from a rule of $\mathrm{R}^-$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
 <!-- ⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (□C₁) -->
 $$\frac{\begin{gathered}
