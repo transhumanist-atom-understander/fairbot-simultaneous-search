@@ -40,12 +40,37 @@ But why do I need that extra box on your cooperation, and a comparison for defec
 
 [I played all the matches using the decider for the logic of proof order, $\mathrm{R}$](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 I'll show you the arguments that work in $\mathrm{R}$.
+By an "argument" I mean a material conditional that is a theorem of $\mathrm{R}$, which I'll show with the premises above a line and the conclusion below it.
+
+To make the notation more concise, let $C\_1$ mean $X(Y)=C$, $D\_1$ mean $X(Y)=D$, $C\_2$ mean $Y(X)=C$, and $D\_2$ mean $Y(X)=D$.
 
 FairBot vs CooperateBot:
 
 <!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (C₂ ∧ ¬D₂)) → (□C₁) -->
 $$\frac{\begin{gathered}
-X(Y) = C \leftrightarrow \Box \Box Y(X) = C \prec \Box (\Box Y(X) = D \prec \Box X(Y) = D) \\
-\wedge (X(Y) = D \leftrightarrow \Box (\Box Y(X) = D \prec \Box X(Y) = D) \prec \Box \Box Y(X) = C) \\
-\wedge (Y(X) = C \wedge \neg Y(X) = D)
-\end{gathered}}{\Box X(Y) = C}$$
+C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
+D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
+C₂ \wedge \neg D₂
+\end{gathered}}{\Box C₁}$$
+
+FairBot vs DefectBot:
+
+<!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (D₂ ∧ ¬C₂)) → (□□D₁) -->
+$$\frac{\begin{gathered}
+C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
+D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
+D₂ \wedge \neg C₂
+\end{gathered}}{\Box\Box D₁}$$
+
+For FairBot vs FairBot my decider timed out, but Claude found a lemma:
+
+<!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ ((C₂ ↔ □□C₁ ≼ □(□D₁ ≺ □D₂)) ∧ (D₂ ↔ □(□D₁ ≺ □D₂) ≺ □□C₁))) → ((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) -->
+$$\frac{\begin{gathered}
+C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
+D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
+C₂ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₁ \prec \Box D₂) \\
+D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁
+\end{gathered}}{\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot \rightarrow C₁ \wedge C₂}$$
+
+
+
