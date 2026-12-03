@@ -55,7 +55,6 @@ C₂ \wedge \neg D₂
 
 FairBot vs DefectBot:
 
-<!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (D₂ ∧ ¬C₂)) → (□□D₁) -->
 $$\frac{\begin{gathered}
 C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
 D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
@@ -64,7 +63,6 @@ D₂ \wedge \neg C₂
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
-<!-- ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ ((C₂ ↔ □□C₁ ≼ □(□D₁ ≺ □D₂)) ∧ (D₂ ↔ □(□D₁ ≺ □D₂) ≺ □□C₁))) → ((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) -->
 $$\frac{\begin{gathered}
 C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
 D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
@@ -76,7 +74,6 @@ This means that in Peano arithmetic plus consistency, double-boxed cooperation i
 
 We also have a trivial lemma from a rule of $\mathrm{R}$ that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
-<!-- ⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (□C₁) -->
 $$\frac{\begin{gathered}
 (\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂) \\
 C₁ \rightarrow \Box C₁ \\
