@@ -38,7 +38,8 @@ I guess they make sense.
 My cooperation condition involves your cooperation, my defection condition involves your defection.
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
-[I played all the matches using a decider for the logic of proof order](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search), or rather for $\mathrm{R}^-$, its version without reflection: what is true in the standard model, the logic $\mathrm{R}$, then follows by stripping the boxes off the conclusion.
+[I played all the matches using a decider for the logic of proof order](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
+
 I'll show you the arguments that work in $\mathrm{R}$.
 By an "argument" I mean a material conditional which is a theorem of $\mathrm{R}$.
 So the premises are assumed to be true and provable, as the definitions of the bots are.
