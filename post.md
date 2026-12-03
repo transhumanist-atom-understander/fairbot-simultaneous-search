@@ -68,7 +68,7 @@ $$\frac{\begin{gathered}
 \boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
 \boxdot(C₂ \leftrightarrow \Box\Box C₁ \preceq \Box(\Box D₁ \prec \Box D₂)) \\
 \boxdot(D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁)
-\end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂}$$
+\end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂)}$$
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
 
