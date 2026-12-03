@@ -39,7 +39,7 @@ Then the main lemma.
 ⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ ((C₂ ↔ □□C₁ ≼ □(□D₁ ≺ □D₂)) ∧ (D₂ ↔ □(□D₁ ≺ □D₂) ≺ □□C₁))) → ((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂))
 ```
 
-From these lemmas, cooperation follows an ordinary probability logic
+From these lemmas, cooperation follows in ordinary provability logic
 
 ```
 ⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (□C₁)

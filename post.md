@@ -28,7 +28,7 @@ This is like a simultaneous search version of FairBot from the modal combat pape
 The cooperation condition is "there's a proof you cooperate".
 Using modal logic notation, $\Box Y(X)=C$.
 
-The defection condition is "there's a proof that your defection is proved before my defection".
+The defection condition is "your defection is proved before my defection".
 This statement is about another simultaneous search.
 It says that when we enumerate PA proofs, $Y(X)=D$ comes before $X(Y)=D$.
 In the notation of [the logic of ordering proofs](https://www.lesswrong.com/posts/6885Zg4cZZc6YLhjf/the-problem-with-modal-agents-is-the-first-action): $\Box Y(X) = D \prec \Box X(Y) = D$.
@@ -38,9 +38,10 @@ I guess they make sense.
 My cooperation condition involves your cooperation, my defection condition involves your defection.
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
-[I played all the matches using the decider for the logic of proof order, $\mathrm{R}$](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
-I'll show you the arguments that work in $\mathrm{R}$.
-By an "argument" I mean a material conditional that is a theorem of $\mathrm{R}$, which I'll show with the premises above a line and the conclusion below it.
+[I played all the matches using a decider for the logic of proof order](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search), or rather for $\mathrm{R}^-$, its version without reflection: what is true in the standard model, the logic $\mathrm{R}$, then follows by stripping the boxes off the conclusion.
+I'll show you the arguments that work in $\mathrm{R}^-$.
+By an "argument" I mean a theorem of $\mathrm{R}^-$ of the form $\boxdot P \rightarrow Q$, where $\boxdot P$ means $P \wedge \Box P$, which I'll show with the premises $P$ above a line and the conclusion $Q$ below it.
+So the premises are assumed to be true and provable, as the definitions of the bots are.
 
 To make the notation more concise, let $C\_1$ mean $X(Y)=C$, $D\_1$ mean $X(Y)=D$, $C\_2$ mean $Y(X)=C$, and $D\_2$ mean $Y(X)=D$.
 
@@ -66,13 +67,13 @@ For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 $$\frac{\begin{gathered}
 C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
 D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
-C₂ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₁ \prec \Box D₂) \\
+C₂ \leftrightarrow \Box\Box C₁ \preceq \Box(\Box D₁ \prec \Box D₂) \\
 D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁
 \end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂}$$
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
 
-We also have a trivial lemma from a rule of $\mathrm{R}$ that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
+We also have trivial lemmas, from a rule of $\mathrm{R}^-$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
 $$\frac{\begin{gathered}
 (\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂) \\
