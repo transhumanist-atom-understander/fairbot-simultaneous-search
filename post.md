@@ -49,26 +49,26 @@ $\boxdot P$ means $P \land \Box P$.
 FairBot vs CooperateBot:
 
 $$\frac{\begin{gathered}
-C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
-D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
-C₂ \wedge \neg D₂
+\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
+\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
+\boxdot(C₂ \wedge \neg D₂)
 \end{gathered}}{\Box C₁}$$
 
 FairBot vs DefectBot:
 
 $$\frac{\begin{gathered}
-C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
-D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
-D₂ \wedge \neg C₂
+\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
+\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
+\boxdot(D₂ \wedge \neg C₂)
 \end{gathered}}{\Box\Box D₁}$$
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
 $$\frac{\begin{gathered}
-C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁) \\
-D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂ \\
-C₂ \leftrightarrow \Box\Box C₁ \preceq \Box(\Box D₁ \prec \Box D₂) \\
-D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁
+\boxdot(C₁ \leftrightarrow \Box\Box C₂ \preceq \Box(\Box D₂ \prec \Box D₁)) \\
+\boxdot(D₁ \leftrightarrow \Box(\Box D₂ \prec \Box D₁) \prec \Box\Box C₂) \\
+\boxdot(C₂ \leftrightarrow \Box\Box C₁ \preceq \Box(\Box D₁ \prec \Box D₂)) \\
+\boxdot(D₂ \leftrightarrow \Box(\Box D₁ \prec \Box D₂) \prec \Box\Box C₁)
 \end{gathered}}{(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂}$$
 
 This means that in Peano arithmetic plus consistency, double-boxed cooperation implies cooperation.
@@ -76,9 +76,9 @@ This means that in Peano arithmetic plus consistency, double-boxed cooperation i
 We also have trivial lemmas, from a rule of $\mathrm{R}^-$ that a comparison implies its provability, that cooperation implies provable cooperation, so from there we can make an argument with Löb's theorem:
 
 $$\frac{\begin{gathered}
-(\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow (C₁ \wedge C₂) \\
-C₁ \rightarrow \Box C₁ \\
-C₂ \rightarrow \Box C₂
+\boxdot((\Box\Box C₁ \wedge \Box\Box C₂ \wedge \neg\Box\bot) \rightarrow C₁ \wedge C₂) \\
+\boxdot(C₁ \rightarrow \Box C₁) \\
+\boxdot(C₂ \rightarrow \Box C₂)
 \end{gathered}}{\Box C₁}$$
 
 That proves cooperation with itself.
