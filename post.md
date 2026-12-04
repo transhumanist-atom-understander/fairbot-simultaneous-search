@@ -44,7 +44,7 @@ The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA
 [I proved the required conditionals in $\mathrm{R}^-$ using a decision procedure](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
 To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
-I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunctions of the premises as the antecedent and the conclusion as the consequent.
+I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunction of the premises as the antecedent and the conclusion as the consequent.
 
 FairBot vs CooperateBot:
 
