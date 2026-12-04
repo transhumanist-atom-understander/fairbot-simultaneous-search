@@ -38,10 +38,10 @@ I guess they make sense.
 My cooperation condition involves your cooperation, my defection condition involves your defection.
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
-To play FairBot against each opponent, we will make arguments in the logic of proof order, $\mathrm{R}$.
-The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA} \vdash Q$, we will prove $\mathrm{R} \vdash \boxdot P \rightarrow Q$, where $\boxdot P$ means $P \land \Box P$.
+To play FairBot against each opponent, we will make arguments in a logic of proof order, $\mathrm{R}^-$.
+The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA} \vdash Q$, we will prove $\mathrm{R}^- \vdash \boxdot P \rightarrow \Box^n Q$, where $\boxdot P$ means $P \land \Box P$, and $\Box^n$ means some finite number of boxes.
 
-[I proved the required conditionals in $\mathrm{R}$ using a decision procedure for a weakened logic](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
+[I proved the required conditionals in $\mathrm{R}^-$ using a decision procedure](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
 To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
 I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunctions of the premises as the antecedent and the conclusion as the consequent.
@@ -52,7 +52,7 @@ $$\frac{\begin{gathered}
 \boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
 \boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
 \boxdot(C_2 \wedge \neg D_2)
-\end{gathered}}{C_1}$$
+\end{gathered}}{\Box C_1}$$
 
 FairBot vs DefectBot:
 
@@ -60,7 +60,7 @@ $$\frac{\begin{gathered}
 \boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
 \boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
 \boxdot(D_2 \wedge \neg C_2)
-\end{gathered}}{D_1}$$
+\end{gathered}}{\Box\Box D_1}$$
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
@@ -79,4 +79,4 @@ $$\frac{\begin{gathered}
 \boxdot((\Box\Box C_1 \wedge \Box\Box C_2 \wedge \neg\Box\bot) \rightarrow (C_1 \wedge C_2)) \\
 \boxdot(C_1 \rightarrow \Box C_1) \\
 \boxdot(C_2 \rightarrow \Box C_2)
-\end{gathered}}{C_1}$$
+\end{gathered}}{\Box C_1}$$
