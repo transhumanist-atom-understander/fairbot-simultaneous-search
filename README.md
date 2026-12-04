@@ -6,8 +6,7 @@ Then `uv sync` this repo and `sh run.sh`.
 There may be some issue with the wrapper not using the right Lean version, and maybe it only works on my computer because I have Lean 4.34.0 set as the default.
 
 The decider is for the logic $\mathrm{R}^-$.
-What we really want are the theorems of $\mathrm{R}$ that we get by stripping boxes off the conclusion.
-The definition of these logics and the completeness theorem for $\mathrm{R}$ are in [Guaspari & Solovay (1979) "Rosser sentences"](https://www.sciencedirect.com/science/article/pii/0003484379900172).
+The definition of this logic is in [Guaspari & Solovay (1979) "Rosser sentences"](https://www.sciencedirect.com/science/article/pii/0003484379900172).
 
 Listing the theorems I checked in the decider, in the form the decider takes them.
 
