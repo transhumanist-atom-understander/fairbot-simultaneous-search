@@ -16,7 +16,7 @@ def X(Y):
 If it finds neither, it runs forever, neither cooperating nor defecting.
 
 What I like about simultaneous proof search is that if PA is inconsistent, then the result is indeterminate, in the sense that it depends on the search order.
-This is in contrast to the modal agents from [the MIRI modal combat paper](https://arxiv.org/abs/1401.5577), [which cooperate if PA is inconsistent](https://www.lesswrong.com/posts/6885Zg4cZZc6YLhjf/the-problem-with-modal-agents-is-the-first-action).
+This is in contrast to the modal agents from [the MIRI modal combat paper](https://arxiv.org/abs/1401.5577), which [cooperate if PA is inconsistent](https://www.lesswrong.com/posts/6885Zg4cZZc6YLhjf/the-problem-with-modal-agents-is-the-first-action).
 
 What should "I should cooperate" and "I should defect" be?
 The cooperation condition and the defection condition define the bot.
