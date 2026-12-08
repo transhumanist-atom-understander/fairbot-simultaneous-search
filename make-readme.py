@@ -17,6 +17,7 @@ The decider is for the logic $\mathrm{{R}}^-$.
 The definition of this logic is in [Guaspari & Solovay (1979) "Rosser sentences"](https://www.sciencedirect.com/science/article/pii/0003484379900172).
 
 Listing the theorems I checked in the decider, in the form the decider takes them.
+A conclusion `¬□⊥ → C₁` means that PA plus its own consistency ($\mathrm{{PA}}+1$) proves cooperation, and `¬□□⊥ → D₁` means that $\mathrm{{PA}}+2$ proves defection.
 
 FairBot vs CooperateBot:
 

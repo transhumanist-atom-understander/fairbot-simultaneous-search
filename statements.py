@@ -17,9 +17,9 @@ fb1 = fb_template.format(x = '₁', y = '₂')
 fb2 = fb_template.format(x = '₂', y = '₁')
 
 print('vs_cb,', end='')
-print(argument([fb1, cb2], '□C₁'))
+print(argument([fb1, cb2], '¬□⊥ → C₁'))
 print('vs_db,', end='')
-print(argument([fb1, db2], '□□D₁'))
+print(argument([fb1, db2], '¬□□⊥ → D₁'))
 persistence_lemmas = ['C₁ → □C₁',
                       'C₂ → □C₂']
 print('persistence_1,', end='')
@@ -30,4 +30,4 @@ main_lemma = '(□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)'
 print('main_lemma,', end='')
 print(argument([fb1, fb2], main_lemma))
 print('vs_fb,', end='')
-print(argument([main_lemma] + persistence_lemmas, '□C₁'))
+print(argument([main_lemma] + persistence_lemmas, '¬□⊥ → C₁'))

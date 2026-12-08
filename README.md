@@ -9,17 +9,18 @@ The decider is for the logic $\mathrm{R}^-$.
 The definition of this logic is in [Guaspari & Solovay (1979) "Rosser sentences"](https://www.sciencedirect.com/science/article/pii/0003484379900172).
 
 Listing the theorems I checked in the decider, in the form the decider takes them.
+A conclusion `¬□⊥ → C₁` means that PA plus its own consistency ($\mathrm{PA}+1$) proves cooperation, and `¬□□⊥ → D₁` means that $\mathrm{PA}+2$ proves defection.
 
 FairBot vs CooperateBot:
 
 ```
-⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (C₂ ∧ ¬D₂)) → (□C₁)
+⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (C₂ ∧ ¬D₂)) → (¬□⊥ → C₁)
 ```
 
 FairBot vs DefectBot:
 
 ```
-⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (D₂ ∧ ¬C₂)) → (□□D₁)
+⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) ∧ (D₂ ∧ ¬C₂)) → (¬□□⊥ → D₁)
 ```
 
 My decider is too slow to check FairBot vs FairBot, but we can do it by proving some lemmas.
@@ -41,6 +42,6 @@ Then the main lemma.
 From these lemmas, cooperation follows in ordinary provability logic
 
 ```
-⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (□C₁)
+⊡(((□□C₁ ∧ □□C₂ ∧ ¬□⊥) → (C₁ ∧ C₂)) ∧ (C₁ → □C₁) ∧ (C₂ → □C₂)) → (¬□⊥ → C₁)
 ```
 
