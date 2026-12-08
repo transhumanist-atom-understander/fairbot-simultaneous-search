@@ -46,6 +46,21 @@ The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA
 [I proved the required conditionals in $\mathrm{R}^-$ using a decision procedure](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
 To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
+Then,
+
+* "I should cooperate" is $\Box\Box C_2$.
+
+* "I should defect" is $\Box(\Box D_2 \prec \Box D_1)$
+
+The FairBot cooperates if "I should cooperate" is found first:
+
+$$\Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)$$
+
+I use $\preceq$ here because the logic doesn't know we can't have ties.
+
+That's our condition for $C_1$.
+The condition for $D_1$ must be specified separately, as the complementary statement that "I should defect" is found first.
+
 I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunction of the premises as the antecedent and the conclusion as the consequent.
 
 FairBot vs CooperateBot:
