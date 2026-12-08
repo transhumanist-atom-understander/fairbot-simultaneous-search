@@ -48,7 +48,7 @@ The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA
 To make the notation more concise, let $C_1$ mean $X(Y)=C$, $D_1$ mean $X(Y)=D$, $C_2$ mean $Y(X)=C$, and $D_2$ mean $Y(X)=D$.
 Then,
 
-* "I should cooperate" is $\Box\Box C_2$.
+* "I should cooperate" is $\Box\Box C_2$
 
 * "I should defect" is $\Box(\Box D_2 \prec \Box D_1)$
 
