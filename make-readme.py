@@ -46,7 +46,7 @@ Then the main lemma.
 {theorems['main_lemma']}
 ```
 
-From these lemmas, cooperation follows in ordinary provability logic
+From these lemmas, cooperation follows in ordinary provability logic.
 
 ```
 {theorems['vs_fb']}
