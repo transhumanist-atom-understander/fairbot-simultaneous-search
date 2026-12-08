@@ -10,8 +10,7 @@ The definition of this logic is in [Guaspari & Solovay (1979) "Rosser sentences"
 
 Listing the theorems I checked in the decider, in the form the decider takes them.
 
-FairBot never both cooperates and defects, whatever the opponent does.
-This needs no consistency assumption: a comparison and its strict converse can't both hold in $\mathrm{R}^-$.
+First, checking that for the FairBot, cooperation and defection are mutually exclusive:
 
 ```
 ((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) → ¬(C₁ ∧ D₁)
