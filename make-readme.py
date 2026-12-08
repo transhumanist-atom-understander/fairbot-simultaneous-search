@@ -18,6 +18,12 @@ The definition of this logic is in [Guaspari & Solovay (1979) "Rosser sentences"
 
 Listing the theorems I checked in the decider, in the form the decider takes them.
 
+First, checking that for the FairBot, cooperation and defection are mutually exclusive:
+
+```
+{theorems['exclusive']}
+```
+
 FairBot vs CooperateBot:
 
 ```

@@ -16,6 +16,8 @@ fb_template = (
 fb1 = fb_template.format(x = '₁', y = '₂')
 fb2 = fb_template.format(x = '₂', y = '₁')
 
+print('exclusive,', end='')
+print(f'({fb1}) → ¬(C₁ ∧ D₁)')
 print('vs_cb,', end='')
 print(argument([fb1, cb2], '¬□⊥ → C₁'))
 print('vs_db,', end='')
