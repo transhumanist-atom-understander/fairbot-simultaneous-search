@@ -60,6 +60,7 @@ I use $\preceq$ here because the logic doesn't know we can't have ties.
 
 That's our condition for $C_1$.
 The condition for $D_1$ must be specified separately, as the complementary statement that "I should defect" is found first.
+$C_1$ and $D_1$ are mutually exclusive, but they can both be false, meaning the loop runs forever without returning a value.
 
 I'll write each argument as premises above a line and a conclusion below, meaning a material conditional with the conjunction of the premises as the antecedent and the conclusion as the consequent.
 
