@@ -39,7 +39,9 @@ My cooperation condition involves your cooperation, my defection condition invol
 But why do I need that extra box on your cooperation, and a comparison for defection?
 
 To play FairBot against each opponent, we will make arguments in a logic of proof order, $\mathrm{R}^-$.
-The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA} \vdash Q$, we will prove $\mathrm{R}^- \vdash \boxdot P \rightarrow \Box^n Q$, where $\boxdot P$ means $P \land \Box P$, and $\Box^n$ means some finite number of boxes.
+We will use that to get conclusions in $\mathrm{PA} + n$, meaning Peano arithmetic with $n$ consistency assuptions (that is, $\mathrm{PA}+n+1$ assumes the consistency of $\mathrm{PA}+n$).
+
+The strategy is that if we want to go from $\mathrm{PA} \vdash P$ to $\mathrm{PA}+n \vdash Q$, we will prove $\mathrm{R}^- \vdash \boxdot P \rightarrow (\lnot \Box^n Q)$, where $\boxdot P$ means $P \land \Box P$, and $\Box^n$ means $n$ boxes.
 
 [I proved the required conditionals in $\mathrm{R}^-$ using a decision procedure](https://github.com/transhumanist-atom-understander/fairbot-simultaneous-search).
 
@@ -52,7 +54,9 @@ $$\frac{\begin{gathered}
 \boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
 \boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
 \boxdot(C_2 \wedge \neg D_2)
-\end{gathered}}{\Box C_1}$$
+\end{gathered}}{\neg\Box\bot \rightarrow C_1}$$
+
+So $\mathrm{PA}+1$ proves cooperation.
 
 FairBot vs DefectBot:
 
@@ -60,7 +64,9 @@ $$\frac{\begin{gathered}
 \boxdot(C_1 \leftrightarrow \Box\Box C_2 \preceq \Box(\Box D_2 \prec \Box D_1)) \\
 \boxdot(D_1 \leftrightarrow \Box(\Box D_2 \prec \Box D_1) \prec \Box\Box C_2) \\
 \boxdot(D_2 \wedge \neg C_2)
-\end{gathered}}{\Box\Box D_1}$$
+\end{gathered}}{\neg\Box\Box\bot \rightarrow D_1}$$
+
+So $\mathrm{PA}+2$ proves defection.
 
 For FairBot vs FairBot my decider timed out, but Claude found a lemma:
 
@@ -79,4 +85,6 @@ $$\frac{\begin{gathered}
 \boxdot((\Box\Box C_1 \wedge \Box\Box C_2 \wedge \neg\Box\bot) \rightarrow (C_1 \wedge C_2)) \\
 \boxdot(C_1 \rightarrow \Box C_1) \\
 \boxdot(C_2 \rightarrow \Box C_2)
-\end{gathered}}{\Box C_1}$$
+\end{gathered}}{\neg\Box\bot \rightarrow C_1}$$
+
+So $\mathrm{PA}+1$ proves cooperation.
