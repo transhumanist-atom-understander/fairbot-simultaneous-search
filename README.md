@@ -14,7 +14,7 @@ FairBot never both cooperates and defects, whatever the opponent does.
 This needs no consistency assumption: a comparison and its strict converse can't both hold in $\mathrm{R}^-$.
 
 ```
-⊡(((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂))) → (¬(C₁ ∧ D₁))
+((C₁ ↔ □□C₂ ≼ □(□D₂ ≺ □D₁)) ∧ (D₁ ↔ □(□D₂ ≺ □D₁) ≺ □□C₂)) → ¬(C₁ ∧ D₁)
 ```
 
 FairBot vs CooperateBot:
