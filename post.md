@@ -26,12 +26,12 @@ It defects against an unconditional defector (DefectBot), but fails to exploit a
 This is like a simultaneous search version of FairBot from the modal combat paper.
 
 The cooperation condition is "there's a proof you cooperate".
-Using modal logic notation, $\Box Y(X)=C$.
+Using modal logic notation, $\Box (Y(X) = C)$.
 
 The defection condition is "your defection is proved before my defection".
 This statement is about another simultaneous search.
 It says that when we enumerate PA proofs, $Y(X)=D$ comes before $X(Y)=D$.
-In the notation of [the logic of ordering proofs](https://www.sciencedirect.com/science/article/pii/0003484379900172): $\Box Y(X) = D \prec \Box X(Y) = D$.
+In the notation of [the logic of ordering proofs](https://www.sciencedirect.com/science/article/pii/0003484379900172): $\Box (Y(X) = D) \prec \Box (X(Y) = D)$.
 
 I don't have a rationale for these statements, because I found them by brute force with a decision procedure for the logic.
 I guess they make sense.
